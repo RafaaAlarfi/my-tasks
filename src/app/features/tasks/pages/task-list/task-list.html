@@ -1,0 +1,6 @@
+<h2>Tasks</h2>
+<p class="text-muted">{{ doneCount() }} of {{ tasks().length }} done</p>
+
+@for (task of tasks(); track task.id) {
+  <p>{{ task.title }}</p>
+}
